@@ -11,4 +11,3 @@ https://github.com/lagrandebuche/MTEC-2280/blob/master/Carlos_and_%20Maxime_work
 ## Code
 
 https://github.com/lagrandebuche/MTEC-2280/blob/master/buttonGame/buttonGame.ino#L1
-![](https://github.com/lagrandebuche/MTEC-2280/blob/master/buttonGame/buttonGame.ino#L1)
