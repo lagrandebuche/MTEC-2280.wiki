@@ -6,7 +6,6 @@ The Button Game is pretty easy to play.  There are two players facing each other
 
 ## I/O Worksheet
 
-![The Button Game I/O Worksheet](https://github.com/lagrandebuche/MTEC-2280/blob/master/Carlos_and_%20Maxime_worksheet.pdf)
+https://github.com/lagrandebuche/MTEC-2280/blob/master/Carlos_and_%20Maxime_worksheet.pdf
 
 ## Code
-
