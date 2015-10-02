@@ -1,6 +1,6 @@
 # The Button Game
 
-The Button Game is pretty easy to play.  There are two player facing each other.  One player have to guess what button the other player will press.  If he/she press the same button, all the LEDs will light up. 
+The Button Game is pretty easy to play.  There are two players facing each other.  One player have to guess what button the other player will press at the count of three.  If he/she press the same button, all the LEDs will light up. 
 
 ![](https://github.com/lagrandebuche/MTEC-2280/blob/master/CarlosAndMaximeChangeLifeProject.jpg)
 
