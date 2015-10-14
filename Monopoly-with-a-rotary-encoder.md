@@ -1,0 +1,3 @@
+# monopoly enhanced with the rotary encoder
+
+We all played to monopoly when we were young or if you are like me, you still play.  One of the rules is that when you pass the beginning of the board, you reveice $20000.  To incorporate a little bit of spice at this moment, using the rotary encoder to select a different amount from $0 to $40000 could be implemented.  We would use a similar code used for created the "digital die", but instead of setting the values from 1 to 5, we would set them up to 0 through 39999.  Let's change some rules!
