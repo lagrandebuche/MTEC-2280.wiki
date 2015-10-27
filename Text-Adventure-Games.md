@@ -9,3 +9,7 @@ It is Summer 1983, you spent the day in Brooklyn and realize that it is already 
 The game is the typical text adventure type.  The player goes through his/her adventure and meets challenges all along.  
 Every challenge will have 3 possible decisions that the player can make.   
 
+### Game setup
+
+![Text Adventure](https://github.com/lagrandebuche/MTEC-2280/blob/master/Text_Adventure%20Setup.JPG)
+
