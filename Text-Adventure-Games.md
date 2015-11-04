@@ -13,7 +13,7 @@ Every challenge will have 3 possible decisions that the player can make.
 
 ### Game setup
 
-
+![Game](https://github.com/lagrandebuche/MTEC-2280/blob/master/TextBase.jpg)
 
 ### Code
 
