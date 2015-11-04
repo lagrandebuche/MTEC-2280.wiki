@@ -1,4 +1,4 @@
-# Text Adventure Games
+# Text Adventure GamesMax & Danny
 
 ## Title:  Waking up in the Bronx
 
