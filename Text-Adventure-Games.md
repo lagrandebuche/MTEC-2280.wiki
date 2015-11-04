@@ -13,10 +13,7 @@ Every challenge will have 3 possible decisions that the player can make.
 
 ### Game setup
 
-![Text Adventure](https://github.com/lagrandebuche/MTEC-2280/blob/master/Text_Adventure%20Setup.JPG)
+
 
 ### Code
 
-This is not currently working, but we are working on it. 
- 
-[Code](https://github.com/lagrandebuche/MTEC-2280/blob/master/Text_based_game/Text_based_game.ino)
