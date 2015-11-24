@@ -16,8 +16,8 @@ Every challenge will have 3 possible decisions that the player can make.
 ![Game](https://github.com/lagrandebuche/MTEC-2280/blob/master/TextBase.jpg)
 
 ### Connection
--Pin 5,6,7 were used to connect the button 1,2,3.
--Pin 4, 6, 10, 11, 12, 13 were used to connect the LCD screen
+-Pins 5,6,7 were used to connect the button 1,2,3 and 
+pins 4, 6, 10, 11, 12, 13 were used to connect the LCD screen
 
 
 ### Code
