@@ -17,7 +17,7 @@ Every challenge will have 3 possible decisions that the player can make.
 
 ### Connection
 -Pin 5,6,7 were used to connect the button 1,2,3.
-
+-Pin 4, 6, 10, 11, 12, 13 were used to connect the LCD screen
 
 
 ### Code
@@ -27,5 +27,4 @@ Every challenge will have 3 possible decisions that the player can make.
 ### Serial code
 
 [Serial Code](https://github.com/lagrandebuche/MTEC-2280/blob/master/Serial_Text_based_Games/Serial_Text_based_Games.ino)
-
 
