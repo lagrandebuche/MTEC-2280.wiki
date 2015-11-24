@@ -15,10 +15,9 @@ Every challenge will have 3 possible decisions that the player can make.
 
 ![Game](https://github.com/lagrandebuche/MTEC-2280/blob/master/TextBase.jpg)
 
-### Connection
--Pins 5,6,7 were used to connect the button 1,2,3 and 
-pins 4, 6, 10, 11, 12, 13 were used to connect the LCD screen
-
+### Inputs and Outputs
+* Input: Pins 5,6,7 were used to connect the button 1,2,3 
+* Output: pins 4, 6, 10, 11, 12, 13 were used to connect the LCD screen
 
 ### Code
 
@@ -27,4 +26,8 @@ pins 4, 6, 10, 11, 12, 13 were used to connect the LCD screen
 ### Serial code
 
 [Serial Code](https://github.com/lagrandebuche/MTEC-2280/blob/master/Serial_Text_based_Games/Serial_Text_based_Games.ino)
+
+### Conclusion
+
+Coming directly from CST 1101, I had no real knowledge of coding except the concept of variables, functions, and argument, so it has been very challenging to create this game.  However, we learned a lot from the MTEC students.  We learned how to implement the state machine into the code which allows to organize the process and 
 
