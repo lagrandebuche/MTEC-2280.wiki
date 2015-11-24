@@ -15,6 +15,15 @@ Every challenge will have 3 possible decisions that the player can make.
 
 ![Game](https://github.com/lagrandebuche/MTEC-2280/blob/master/TextBase.jpg)
 
+### Connection
+-Pin 5,6,7 were used to connect the button 1,2,3.
+
+
+
 ### Code
 
-https://github.com/lagrandebuche/MTEC-2280/blob/master/Text_based_Games_V7.ino
+[Code](https://github.com/lagrandebuche/MTEC-2280/blob/master/Text_based_Games_V7.ino)
+
+### Serial code
+
+
