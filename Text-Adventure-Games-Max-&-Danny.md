@@ -29,5 +29,11 @@ Every challenge will have 3 possible decisions that the player can make.
 
 ### Conclusion
 
-Coming directly from CST 1101, I had no real knowledge of coding except the concept of variables, functions, and argument, so it has been very challenging to create this game.  However, we learned a lot from the MTEC students.  We learned how to implement the state machine into the code which allows to organize the process and 
+Coming directly from CST 1101, I had no real knowledge of coding except the concept of variables, functions, and argument, so it has been very challenging to create this game.  However, we learned a lot from the MTEC students.  We learned how to implement the state machine into the code which allows to organize the process.  The serial part was much more complicated troubleshooting was impossible from an exterior help.
 
+Issues that occurred during this assignment:
+* The code was stuck in loops and it was too fast to even read the string. so we had to create two new states to split the steps.
+* At one point we had one more bracket, which stopped the code and did not want to go to the next step.
+* We had issues to make the buttons works and I am still a little bit confused of how it has been fixed.
+
+I really which that there was an intermediate class to learn coding before being thrown in this one.    
