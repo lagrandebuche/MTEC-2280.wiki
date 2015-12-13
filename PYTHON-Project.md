@@ -1,0 +1,10 @@
+For this project, Danny And I chose to take the game created on the Arduino and we modified it for python.  When the player make a choice, the Arduino plays a music.  There are three different Melodies.  One when the player makes the right choice, one when he/she does not, and one when the player win the game.
+
+## Python Code
+
+
+
+
+## Arduino Code
+
+https://github.com/lagrandebuche/MTEC-2280/tree/master/PythonProject/PythonGameArduinoFinal
