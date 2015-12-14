@@ -2,6 +2,7 @@ For this project, Danny And I chose to take the game created on the Arduino and 
 
 ## Python Code
 
+[Code](https://github.com/lagrandebuche/MTEC-2280/blob/master/PythonProject/PythonGameV2.py)
 
 
 
