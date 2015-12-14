@@ -7,7 +7,7 @@ For this project, Danny And I chose to take the game created on the Arduino and 
 
 ## Arduino Code
 
-https://github.com/lagrandebuche/MTEC-2280/blob/master/PythonProject/PythonGameArduinoFinal/PythonGameArduinoFinal.ino
+[Melodies](https://github.com/lagrandebuche/MTEC-2280/blob/master/PythonProject/PythonGameArduinoFinal/PythonGameArduinoFinal.ino)
 
 ### Pitch
 [Pitches Code](https://github.com/lagrandebuche/MTEC-2280/blob/master/PythonProject/PythonGameArduinoFinal/pitches.h)
