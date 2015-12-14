@@ -2,9 +2,9 @@ For this project, Danny And I chose to take the game created on the Arduino and 
 
 ## Python Code
 
-https://github.com/lagrandebuche/MTEC-2280/blob/master/PythonProject/PythonGameV2.py
+
 
 
 ## Arduino Code
 
-https://github.com/lagrandebuche/MTEC-2280/tree/master/PythonProject/PythonGameArduinoFinal
+https://github.com/lagrandebuche/MTEC-2280/blob/master/PythonProject/PythonGameArduinoFinal/PythonGameArduinoFinal.ino
